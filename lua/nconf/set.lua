@@ -21,10 +21,15 @@ vim.opt.undodir = os.getenv("HOME") .. "/.config/nvim/undodir"
 vim.opt.undofile = true
 vim.opt.clipboard = "unnamed"
 
-vim.opt.hlsearch = true
-vim.opt.incsearch = true
 vim.opt.ignorecase = true
-vim.opt.smartcase =true
+vim.opt.smartcase = true
+vim.opt.incsearch = true
+vim.opt.hlsearch = true
+vim.opt.showmatch = true
+vim.opt.gdefault = true
+
+vim.opt.hidden = true
+vim.opt.autoread = true
 
 vim.opt.termguicolors = true
 
